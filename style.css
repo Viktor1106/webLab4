@@ -1,0 +1,247 @@
+/* --- Скидання стилів та базові налаштування --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+    color: #444;
+    background-color: #f9f9f9;
+    line-height: 1.5;
+}
+
+p {
+    word-wrap: break-word;
+}
+
+h1 {
+    font-family: "Oswald", sans-serif;
+}
+
+#search-icon {
+    width: 16px;
+    height: 16px;
+}
+
+/* Контейнер для центрування контенту */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- HEADER --- */
+.site-header {
+    background-color: #fff;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Пошук */
+.search-box {
+    position: relative;
+    width: 250px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 8px 30px 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 2px;
+    font-size: 14px;
+    outline: none;
+}
+
+.search-box button {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #888;
+}
+
+/* Іконка гамбургер-меню */
+.hamburger-menu {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.hamburger-menu span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background-color: #333;
+}
+
+/* --- MAIN CONTENT --- */
+.main-content {
+    position: relative;
+    padding-top: 60px;
+    padding-bottom: 100px;
+    overflow-x: hidden;
+    background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.05)), url("./background.jpg");
+    background-size: cover;
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+}
+
+/* Жовтий фон (імітація фарби)
+.background-decor {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 60%;
+    height: 100%;
+    Градієнт імітує жовту пляму з макету
+    background: linear-gradient(135deg, transparent 20%, #ffeb3b 20%, #fdd835 100%);
+    z-index: -1;
+} */
+
+.intro-section {
+    max-width: 600px;
+    margin-bottom: 50px;
+}
+
+.main-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 48px;
+    font-weight: 500;
+    color: #222;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+
+.description {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.6;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 30px;
+}
+
+.service-card {
+    background: #fff;
+    flex: 1;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    padding-bottom: 20px;
+}
+
+.card-image {
+    padding: 30px;
+}
+
+.card-image img {
+    width: 100%;
+    height: 213px;
+    object-fit: cover;
+    display: block;
+    background-size: cover;
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+}
+
+.card-text {
+    padding: 25px;
+}
+
+.card-text h3 {
+    font-family: 'Oswald', sans-serif;
+    color: #fbc02d;
+    font-size: 20px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.card-text p {
+    font-style: italic;
+    color: #808080;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.site-footer {
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 30px 0;
+}
+
+.footer-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: 'Oswald', sans-serif;
+    font-size: 28px;
+    color: #ccc;
+    font-weight: 500;
+}
+
+.footer-nav a {
+    color: #ccc;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 13px;
+    font-family: sans-serif;
+}
+
+.footer-nav a:hover {
+    color: #fff;
+}
+
+.footer-mobile-menu {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .search-box {
+        width: 100%;
+    }
+
+    .intro-section {
+        text-align: center;
+        margin: 0 auto 40px auto;
+    }
+
+    .main-title {
+        font-size: 32px;
+    }
+
+    .footer-nav {
+        display: none;
+    }
+
+    .footer-mobile-menu {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        cursor: pointer;
+    }
+
+    .footer-mobile-menu span {
+        display: block;
+        width: 20px;
+        height: 2px;
+        background-color: #555;
+    }
+}
